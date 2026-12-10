@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.wav
+*.mp3
+*.m4a
+*.mov
+*.mp4
+!docs/media/endurance.mp4
+!docs/media/endurance-silent.mp4
