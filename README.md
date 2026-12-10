@@ -1,5 +1,7 @@
 # 永恒号穿越吸积盘 · Endurance Flight Study
 
+**简体中文** · [English](README.en.md)
+
 [![片尾的倾斜黑洞全景，永恒号在画面右上方](docs/media/escape.jpg)](https://summicron352-tech.github.io/endurance-flight-study/)
 
 用 Three.js 与 WebGL 2 重建《星际穿越》中永恒号掠过卡冈图雅、两艘飞船先后脱架的镜头。短片共 18 个镜头、2,000 帧。我们为这段航程加了一个结尾：镜头留在黑洞全景上，看永恒号慢慢远去。
